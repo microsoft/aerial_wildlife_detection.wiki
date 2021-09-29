@@ -1,9 +1,7 @@
-# Coding conventions
-
 Please follow these instructions below whenever you create, or modify, code within AIDE.
 
 
-## Code organization
+# Code organization
 
 AIDE's core functionality is separated into individual [Modules](https://github.com/microsoft/aerial_wildlife_detection/tree/master/modules) that contain both Web frontend and server backend implementations for specific parts of the code. For example, the `LabelUI` module includes JavaScript files for the actual Web labeling interface and Python scripts for querying, sending, receiving, and saving user annotations and AI model predictions between the database and the client. In addition, it contains a few static files used for the frontend.
 
@@ -30,7 +28,7 @@ Furthermore, each Module must be registered in the [Module Registry](https://git
 
 
 
-## AIDE version identifier
+# AIDE version identifier
 
 Modify the AIDE version identifier in the file [constants/version.py](https://github.com/microsoft/aerial_wildlife_detection/blob/master/constants/version.py). Please follow the precise format:
 `<major>.<minor>.<yymmdd><build>`
@@ -49,7 +47,7 @@ So, for example, a version identifier of `2.1.210929c` means the following:
 
 
 
-## Author acknowledgment
+# Author acknowledgment
 
 If you contribute to the development of AIDE, please add your name in the following places:
 * On the [About page](https://github.com/microsoft/aerial_wildlife_detection/blob/master/modules/StaticFiles/static/templates/about.html#L151) (please apply the same formatting as in the existing entries; use common sense on the length of your description).
@@ -57,11 +55,11 @@ If you contribute to the development of AIDE, please add your name in the follow
 
 
 
-## Coding style
+# Coding style
 
 More conventions are to follow; the list below is not yet complete.
 
-### Python
+## Python
 
 * Use four spaces for each indentation level. Do not use tabstops.
 * Leave two empty lines after each function, also within object classes.
@@ -72,13 +70,13 @@ More conventions are to follow; the list below is not yet complete.
 * Add a header at the top of each `.py` file with at least the year of creation and your name; optionally a brief description if applicable. Also do this for `__init__.py` files.
 
 
-### JavaScript
+## JavaScript
 
 * Use strict equality comparison (`===`) whenever possible.
 * Use the latest format with `class` and `constructor` keywords.
 
 
-## Committing
+# Committing
 
 * Make sure that your name is correctly registered within git and GitHub and clearly visible for each commit you make.
 * Provide a brief explanation as a message in the commit statement. Do not exceed 50 characters. If some aspect of your coding is still incomplete (work in progress), mark this with prefix `[WIP]` in the commit message.
