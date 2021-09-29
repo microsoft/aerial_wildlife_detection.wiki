@@ -4,4 +4,4 @@ This Wiki is to serve as a knowledge base for (i.) the end-user front; and (ii.)
 
 ## Contents
 
-(coming soon)
+[Coding conventions](https://github.com/microsoft/aerial_wildlife_detection/wiki/Coding-conventions)
