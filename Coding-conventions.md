@@ -49,7 +49,7 @@ So, for example, a version identifier of `2.1.210929c` means the following:
 # Code update behavior
 
 AIDE will not always reflect your code changes immediately. To see the effect of your modifications, always perform the following step(s), depending on which type of code you have changed:
-* Database schema: implement your changes to the database in SQL string format in the [migration script](https://github.com/microsoft/aerial_wildlife_detection/blob/master/setup/migrate_aide.py) (**VERY IMPORTANT**). Then, update AIDE's version number as explained above (only then will the changes be applied to the database).
+* Database schema: implement your changes to the database in SQL string format in the [migration script](https://github.com/microsoft/aerial_wildlife_detection/blob/master/setup/migrate_aide.py). **VERY IMPORTANT:** always do this by appending the correct SQL line at the end of the list at the top of the script. Your line **MUST** be executable an arbitrary number of times in a row without throwing errors or making unwanted modifications. Make sure to check previous changes for possible conflicts with your modifications. Finally, update AIDE's version number as explained above (only then will the changes be applied to the database).
 * Python code: restart AIDE after your modifications to see their effect.
 * Javascript code, images, stylesheets: empty the cache of your browser window and reload the page. Update AIDE's version number before you commit; the version number change will force the Web browser of users to reload the most recent file.
 * HTML page templates: restart AIDE after your modifications to see their effect (templates are loaded into system memory upon startup).
