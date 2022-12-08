@@ -65,6 +65,13 @@ If you contribute to the development of AIDE, please add your name in the follow
 
 # Coding style
 
+**Starting with v3.0, the default PyLint conventions will be used.** 
+Transition to these conventions will take a long time and code will not explicitly be refactored, but gradually adapted instead. Conventions will mostly be followed, with the following exceptions where needed:
+* Using the generic class `Exception` is permitted
+* String `.format()` commands will be used in lieu of f-string formatting when dict values need to be accessed (to avoid mixups of single and double quotes)
+* `TODO` flags are permitted
+* Errors about too many arguments or too many lines in module are ignored
+
 More conventions are to follow; the list below is not yet complete.
 
 ## Python
@@ -73,7 +80,7 @@ More conventions are to follow; the list below is not yet complete.
 * Leave two empty lines after each function, also within object classes.
 * Always use single quotes (') for strings and three single quotes (''') for comment blocks at the start of each function as well as multi-line strings (e.g., for SQL statements).
 * Mark temporary solutions, unimplemented parts, and the like, with flag `#TODO: comment`.
-* Use camel case notation if possible.
+* Use underscore case notation if possible (note: until v3.0, AIDE used camel case due to the author's original Java background; sorry about that).
 * For SQL access, make sure to use psycopg2's proper formatting scheme to substitute variable names and provide values. **NEVER, EVER blindly insert values into the string directly or use the `.format()` command on the string!** This opens the door for SQL injection attacks.
 * Add a header at the top of each `.py` file with at least the year of creation and your name; optionally a brief description if applicable. Also do this for `__init__.py` files.
 
